@@ -1,0 +1,28 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Collega SmartThings",
+        "description": "Inserisci un Personal Access Token SmartThings con permessi di lettura e controllo dei dispositivi.",
+        "data": {
+          "token": "Personal Access Token"
+        }
+      },
+      "device": {
+        "title": "Seleziona frigorifero",
+        "description": "Scegli il frigorifero Samsung da aggiungere.",
+        "data": {
+          "device_id": "Frigorifero"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossibile collegarsi a SmartThings.",
+      "invalid_auth": "Token non valido o privo dei permessi richiesti.",
+      "no_refrigerators": "Nessun frigorifero Samsung trovato."
+    },
+    "abort": {
+      "already_configured": "Questo frigorifero è già configurato."
+    }
+  }
+}

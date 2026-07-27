@@ -1,0 +1,39 @@
+name: Segnalazione errore
+description: Segnala un problema dell'integrazione
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Non pubblicare token SmartThings, ID dispositivo, numero di serie o indirizzi MAC.
+  - type: input
+    id: ha_version
+    attributes:
+      label: Versione Home Assistant
+    validations:
+      required: true
+  - type: input
+    id: integration_version
+    attributes:
+      label: Versione integrazione
+    validations:
+      required: true
+  - type: input
+    id: refrigerator_model
+    attributes:
+      label: Modello frigorifero
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrizione
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log rilevanti
+      render: shell

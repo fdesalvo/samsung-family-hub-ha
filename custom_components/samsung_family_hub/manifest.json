@@ -1,0 +1,13 @@
+{
+  "domain": "samsung_family_hub",
+  "name": "Samsung Family Hub Extended",
+  "codeowners": [
+    "@fncweb83"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/fncweb83/samsung-family-hub-ha",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/fncweb83/samsung-family-hub-ha/issues",
+  "version": "0.1.0",
+  "integration_type": "hub"
+}
