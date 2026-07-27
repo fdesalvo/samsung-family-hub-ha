@@ -20,7 +20,7 @@ basata sulle API cloud SmartThings.
 1. Aprire HACS.
 2. Aprire il menu con i tre puntini.
 3. Selezionare **Repository personalizzati**.
-4. Inserire `https://github.com/fncweb83/samsung-family-hub-ha`.
+4. Inserire `https://github.com/fdesalvo/samsung-family-hub-ha`.
 5. Selezionare la categoria **Integrazione**.
 6. Installare **Samsung Family Hub Extended**.
 7. Riavviare Home Assistant.
